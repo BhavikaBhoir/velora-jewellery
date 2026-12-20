@@ -1,0 +1,26 @@
+{
+  "name": "velora-jewellery",
+  "private": true,
+  "version": "2.0.0",
+  "type": "module",
+  "engines": {
+    "node": ">=20.19"
+  },
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "check:images": "node scripts/check-images.mjs"
+  },
+  "dependencies": {
+    "@vitejs/plugin-react": "6.3.1",
+    "framer-motion": "^12.0.0",
+    "gsap": "^3.13.0",
+    "lucide-react": "^0.468.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  },
+  "devDependencies": {
+    "vite": "8.4.4"
+  }
+}
